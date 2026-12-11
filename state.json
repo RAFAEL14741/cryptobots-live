@@ -18,7 +18,7 @@
       "rss:https://u.today/rss": "ok",
       "rss:https://thedefiant.io/api/feed": "ok",
       "rss:https://cryptoslate.com/feed/": "ok",
-      "rss:https://ambcrypto.com/feed/": "ok",
+      "rss:https://ambcrypto.com/feed/": "rss 403",
       "rss:https://coinjournal.net/feed/": "ok",
       "rss:https://zycrypto.com/feed/": "ok",
       "rss:https://news.google.com/rss/search?q=%22doge%22%20OR%20%22dogecoin%22%20OR%20%22doge%22%20OR%20%22btc%22%20OR%20%22bitcoin%22&hl=en-US&gl=US&ceid=US:en": "ok",
@@ -27,7 +27,7 @@
       "rss:https://news.google.com/rss/search?q=%22xrp%22%20OR%20%22ripple%22%20OR%20%22xrp%22%20OR%20%22ltc%22%20OR%20%22litecoin%22&hl=en-US&gl=US&ceid=US:en": "ok",
       "rss:https://news.google.com/rss/search?q=%22ltc%22%20OR%20%22avax%22%20OR%20%22avalanche%22%20OR%20%22avax%22%20OR%20%22shib%22&hl=en-US&gl=US&ceid=US:en": "ok",
       "rss:https://news.google.com/rss/search?q=%22pepe%22%20OR%20%22bonk%22%20OR%20%22mew%22%20OR%20%22brett%22%20OR%20%22toshi%22&hl=en-US&gl=US&ceid=US:en": "ok",
-      "rss:https://news.google.com/rss/search?q=crypto%20hack%20OR%20exploit%20OR%20rugpull%20OR%20delisting%20OR%20%22trading%20halted%22&hl=en-US&gl=US&ceid=US:en": "ok",
+      "rss:https://news.google.com/rss/search?q=crypto%20hack%20OR%20exploit%20OR%20rugpull%20OR%20delisting%20OR%20%22trading%20halted%22&hl=en-US&gl=US&ceid=US:en": "rss 429",
       "data:doge_1h": "ok:binance.us",
       "data:doge_1d": "ok:binance.us",
       "data:btc_1h": "ok:binance.us",
@@ -133,7 +133,7 @@
         "ts": 1796169636521
       }
     },
-    "lastCycleTs": 1797014122425,
+    "lastCycleTs": 1797014425065,
     "sentiment_gates_trades": false
   },
   "doge_1h": {
@@ -150,7 +150,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.50% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1797014122425
+      "ts": 1797014425065
     },
     "outlook": {
       "key": "g4_dn",
@@ -1446,7 +1446,7 @@
     "sentiment": {
       "polarity": 0,
       "n_mentions": 2,
-      "attention_z": -0.857,
+      "attention_z": -0.872,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -1462,7 +1462,6 @@
     },
     "attention": [
       1,
-      1,
       2,
       2,
       2,
@@ -1551,6 +1550,7 @@
       2,
       2,
       0,
+      2,
       2,
       2,
       2,
@@ -1573,7 +1573,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 2.85% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797014122425
+      "ts": 1797014425065
     },
     "outlook": {
       "key": "g4_dn",
@@ -2869,7 +2869,7 @@
     "sentiment": {
       "polarity": 0.042,
       "n_mentions": 6,
-      "attention_z": -1.312,
+      "attention_z": -1.295,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -2900,7 +2900,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      7,
       6,
       7,
       7,
@@ -2995,6 +2994,7 @@
       7,
       7,
       7,
+      6,
       6
     ]
   },
@@ -3012,7 +3012,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.47% below slow MA — needs to cross above first, then clear 0.05%.",
-      "ts": 1797014122425
+      "ts": 1797014425065
     },
     "outlook": {
       "key": "g4_dn",
@@ -3031,7 +3031,7 @@
     },
     "brake": {
       "reason": "bankruptcy: SEC Proposes Rule 15c3-6 to Strengthen Bankruptcy Protections for Bitcoin (BTC) Held at US",
-      "mentions": 95
+      "mentions": 88
     },
     "lastSignal": {
       "ts": 1796101226023,
@@ -4309,13 +4309,12 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0114,
-      "n_mentions": 95,
-      "attention_z": 1.755,
+      "polarity": -0.014,
+      "n_mentions": 88,
+      "attention_z": 1.199,
       "risk_flag": true,
       "risk_reasons": [
-        "bankruptcy: SEC Proposes Rule 15c3-6 to Strengthen Bankruptcy Protections for Bitcoin (BTC) Held at US",
-        "exploit: Ledger ties about one bitcoin to potential exploit of Taproot security flaw - TradingView."
+        "bankruptcy: SEC Proposes Rule 15c3-6 to Strengthen Bankruptcy Protections for Bitcoin (BTC) Held at US"
       ]
     },
     "broker": {
@@ -4329,7 +4328,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      40,
       56,
       59,
       60,
@@ -4424,7 +4422,8 @@
       87,
       87,
       93,
-      95
+      95,
+      88
     ]
   },
   "btc_4h": {
@@ -4441,7 +4440,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 4.43% below slow MA — needs to cross above first, then clear 0%. Price is below the 200-bar trend filter (would block a buy even on a good cross).",
-      "ts": 1797014122425
+      "ts": 1797014425065
     },
     "outlook": {
       "key": "g2_dn",
@@ -4460,7 +4459,7 @@
     },
     "brake": {
       "reason": "exploit: Primal Patches Web Exploit That Exposed Nostr Keys. The social app urged users to revoke b",
-      "mentions": 123
+      "mentions": 113
     },
     "lastSignal": {
       "ts": 1796155232581,
@@ -5738,14 +5737,13 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0267,
-      "n_mentions": 123,
-      "attention_z": 1.555,
+      "polarity": -0.0274,
+      "n_mentions": 113,
+      "attention_z": 0.916,
       "risk_flag": true,
       "risk_reasons": [
         "exploit: Primal Patches Web Exploit That Exposed Nostr Keys. The social app urged users to revoke b",
-        "bankruptcy: SEC Proposes Rule 15c3-6 to Strengthen Bankruptcy Protections for Bitcoin (BTC) Held at US",
-        "exploit: Ledger ties about one bitcoin to potential exploit of Taproot security flaw - TradingView."
+        "bankruptcy: SEC Proposes Rule 15c3-6 to Strengthen Bankruptcy Protections for Bitcoin (BTC) Held at US"
       ]
     },
     "broker": {
@@ -5759,7 +5757,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      57,
       82,
       81,
       81,
@@ -5854,7 +5851,8 @@
       115,
       114,
       122,
-      123
+      123,
+      113
     ]
   },
   "eth_4h": {
@@ -5871,7 +5869,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.46% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1797014122425
+      "ts": 1797014425065
     },
     "outlook": {
       "key": "g4_dn",
@@ -7165,9 +7163,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": 0.0498,
-      "n_mentions": 52,
-      "attention_z": 1.301,
+      "polarity": 0.0424,
+      "n_mentions": 53,
+      "attention_z": 1.411,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -7212,7 +7210,6 @@
       "cooldownUntil": 1796184000000
     },
     "attention": [
-      7,
       40,
       38,
       36,
@@ -7307,7 +7304,8 @@
       50,
       49,
       52,
-      52
+      52,
+      53
     ]
   },
   "sol_1h": {
@@ -7324,7 +7322,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 1.75% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1797014122425
+      "ts": 1797014425065
     },
     "outlook": {
       "key": "g2_dn",
@@ -8621,9 +8619,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": 0.0211,
+      "polarity": 0.0325,
       "n_mentions": 19,
-      "attention_z": 1.255,
+      "attention_z": 1.234,
       "risk_flag": true,
       "risk_reasons": [
         "halt: Solana Slips Under $60 as $6.8M ETF Inflow Fails to Halt Slide - BigGo Finance. &lt;a href"
@@ -8839,7 +8837,6 @@
     },
     "attention": [
       16,
-      16,
       15,
       15,
       16,
@@ -8933,6 +8930,7 @@
       20,
       19,
       19,
+      19,
       19
     ]
   },
@@ -8950,7 +8948,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.75% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797014122425
+      "ts": 1797014425065
     },
     "outlook": {
       "key": "g4_dn",
@@ -10244,9 +10242,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": 0.0312,
-      "n_mentions": 16,
-      "attention_z": 1.219,
+      "polarity": 0.0326,
+      "n_mentions": 15,
+      "attention_z": 0.88,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -10305,7 +10303,6 @@
       "cooldownUntil": 1796270400000
     },
     "attention": [
-      11,
       11,
       11,
       11,
@@ -10400,7 +10397,8 @@
       13,
       14,
       15,
-      16
+      16,
+      15
     ]
   },
   "xrp_4h": {
@@ -10417,7 +10415,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.45% below slow MA — needs to cross above first, then clear 0.1%.",
-      "ts": 1797014122425
+      "ts": 1797014425065
     },
     "outlook": {
       "key": "g4_dn",
@@ -11711,9 +11709,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0381,
-      "n_mentions": 51,
-      "attention_z": 1.093,
+      "polarity": -0.0391,
+      "n_mentions": 50,
+      "attention_z": 0.968,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -11814,7 +11812,6 @@
       "cooldownUntil": 1797019225318
     },
     "attention": [
-      26,
       28,
       30,
       30,
@@ -11909,7 +11906,8 @@
       50,
       48,
       49,
-      51
+      51,
+      50
     ]
   },
   "ltc_4h": {
@@ -11926,7 +11924,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA is 2.47% above slow (past the 0% bar), but there's no fresh cross right now — this only fires on the bar it first crosses. Price is below the 200-bar trend filter (would block a buy even on a good cross).",
-      "ts": 1797014122425
+      "ts": 1797014425065
     },
     "outlook": {
       "key": "g6_dn",
@@ -13222,7 +13220,7 @@
     "sentiment": {
       "polarity": 0.1576,
       "n_mentions": 4,
-      "attention_z": 1.884,
+      "attention_z": 1.831,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -13295,7 +13293,6 @@
       "cooldownUntil": 1791835200000
     },
     "attention": [
-      1,
       2,
       2,
       2,
@@ -13390,6 +13387,7 @@
       4,
       4,
       4,
+      4,
       4
     ]
   },
@@ -13407,7 +13405,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.12% above slow MA — needs a cross with the gap over 0.2% (0.08pts short).",
-      "ts": 1797014122425
+      "ts": 1797014425065
     },
     "outlook": {
       "key": "g5_dn",
@@ -14702,8 +14700,8 @@
     ],
     "sentiment": {
       "polarity": 0,
-      "n_mentions": 21,
-      "attention_z": 1.433,
+      "n_mentions": 22,
+      "attention_z": 1.632,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -14762,7 +14760,6 @@
       "cooldownUntil": 1795550400000
     },
     "attention": [
-      14,
       14,
       14,
       14,
@@ -14857,7 +14854,8 @@
       22,
       22,
       22,
-      21
+      21,
+      22
     ]
   },
   "shib_1h": {
@@ -14874,7 +14872,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.75% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1797014122425
+      "ts": 1797014425065
     },
     "outlook": {
       "key": "g1_dn",
@@ -16297,7 +16295,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA is 1.78% above slow (past the 0% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
-      "ts": 1797014122425
+      "ts": 1797014425065
     },
     "outlook": {
       "key": "g6_dn",
@@ -17593,7 +17591,7 @@
     "sentiment": {
       "polarity": 0,
       "n_mentions": 3,
-      "attention_z": 0.394,
+      "attention_z": 0.38,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -17609,7 +17607,6 @@
     },
     "attention": [
       1,
-      1,
       0,
       0,
       0,
@@ -17698,6 +17695,7 @@
       3,
       3,
       0,
+      3,
       3,
       3,
       3,
@@ -17720,7 +17718,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.62% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797014122425
+      "ts": 1797014425065
     },
     "outlook": {
       "key": "g3_dn",
@@ -19016,7 +19014,7 @@
     "sentiment": {
       "polarity": 0,
       "n_mentions": 5,
-      "attention_z": 1.749,
+      "attention_z": 1.702,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -19031,7 +19029,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      0,
       0,
       0,
       0,
@@ -19126,6 +19123,7 @@
       5,
       5,
       5,
+      5,
       5
     ]
   },
@@ -19143,7 +19141,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.00% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797014122425
+      "ts": 1797014425065
     },
     "outlook": {
       "key": "g4_dn",
@@ -20558,7 +20556,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.03% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797014122425
+      "ts": 1797014425065
     },
     "outlook": {
       "key": "g3_dn",
@@ -21853,8 +21851,8 @@
     ],
     "sentiment": {
       "polarity": 0,
-      "n_mentions": 3,
-      "attention_z": 1.617,
+      "n_mentions": 4,
+      "attention_z": 2.81,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -21903,7 +21901,6 @@
       2,
       2,
       2,
-      2,
       1,
       1,
       1,
@@ -21964,7 +21961,8 @@
       3,
       3,
       3,
-      3
+      3,
+      4
     ]
   },
   "toshi_1h": {
@@ -21981,7 +21979,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.00% above slow MA — needs a cross with the gap over 0.2% (0.20pts short).",
-      "ts": 1797014122425
+      "ts": 1797014425065
     },
     "outlook": {
       "key": "g5_dn",
