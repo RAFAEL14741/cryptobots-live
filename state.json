@@ -69,8 +69,8 @@
         "ts": 1789587322748
       },
       "sol_1h": {
-        "key": "brake:1796731200000",
-        "ts": 1796734836435
+        "key": "buy:1797037200000",
+        "ts": 1797040836669
       },
       "shib_1h": {
         "key": "buy:1796810400000",
@@ -133,24 +133,24 @@
         "ts": 1796169636521
       }
     },
-    "lastCycleTs": 1797040516066,
+    "lastCycleTs": 1797040831142,
     "sentiment_gates_trades": false
   },
   "doge_1h": {
-    "lastBarTs": 1797033600000,
+    "lastBarTs": 1797037200000,
     "last": {
-      "price": 0.04736,
-      "ts": 1797033600000,
-      "fast": 0.04719428571428573,
-      "slow": 0.04705649999999995,
+      "price": 0.04753,
+      "ts": 1797037200000,
+      "fast": 0.04723857142857143,
+      "slow": 0.04707249999999995,
       "label": "MA gap",
       "aboveNote": "fast above slow",
       "belowNote": "fast below slow"
     },
     "explain": {
       "state": "watching",
-      "text": "fast MA is 0.29% above slow (past the 0.2% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
-      "ts": 1797040516066
+      "text": "fast MA is 0.35% above slow (past the 0.2% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
+      "ts": 1797040831142
     },
     "outlook": {
       "key": "g5_dn",
@@ -177,18 +177,11 @@
     "missedEntries": 0,
     "readiness": {
       "state": "already_crossed",
-      "distance": 0.49280910030660563,
-      "gap": 0.2928091003066056,
+      "distance": 0.5527992534313684,
+      "gap": 0.3527992534313683,
       "need": 0.2
     },
     "bars": [
-      [
-        1796389200000,
-        0.05589,
-        0.05641,
-        0.05555,
-        0.05592
-      ],
       [
         1796392800000,
         0.05591,
@@ -1441,12 +1434,19 @@
         0.04762,
         0.04732,
         0.04736
+      ],
+      [
+        1797037200000,
+        0.04749,
+        0.04773,
+        0.04749,
+        0.04753
       ]
     ],
     "sentiment": {
       "polarity": 0.3714,
       "n_mentions": 1,
-      "attention_z": -1.436,
+      "attention_z": -1.404,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -1461,7 +1461,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      2,
       0,
       2,
       2,
@@ -1556,6 +1555,7 @@
       1,
       1,
       1,
+      1,
       1
     ]
   },
@@ -1573,7 +1573,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 3.13% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797040516066
+      "ts": 1797040831142
     },
     "outlook": {
       "key": "g4_dn",
@@ -2869,7 +2869,7 @@
     "sentiment": {
       "polarity": 0.1505,
       "n_mentions": 5,
-      "attention_z": 0.079,
+      "attention_z": 0.104,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -2900,7 +2900,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      7,
       0,
       6,
       7,
@@ -2995,39 +2994,40 @@
       5,
       5,
       5,
+      5,
       5
     ]
   },
   "btc_1h": {
-    "lastBarTs": 1797033600000,
+    "lastBarTs": 1797037200000,
     "last": {
-      "price": 47191.76,
-      "ts": 1797033600000,
-      "fast": 46808.135000000024,
-      "slow": 46752.07239999997,
+      "price": 47468.01,
+      "ts": 1797037200000,
+      "fast": 46884.11700000002,
+      "slow": 46756.37679999996,
       "label": "MA gap",
       "aboveNote": "fast above slow",
       "belowNote": "fast below slow"
     },
     "explain": {
       "state": "watching",
-      "text": "MA just crossed up with a 0.12% gap (past the 0.05% trigger) — buying this check unless sentiment/trend blocks it.",
-      "ts": 1797040516066
+      "text": "fast MA is 0.27% above slow (past the 0.05% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
+      "ts": 1797040831142
     },
     "outlook": {
-      "key": "g5_dn",
+      "key": "g5_up",
       "matched": true,
-      "label": "fast MA 0 to 0.5 ATR from slow, price below the 200-bar line",
-      "n": 817,
-      "pct_up": 54.96,
-      "lo": 51.53,
-      "hi": 58.34,
-      "median_fwd": 0.1,
-      "lean": "leans up",
+      "label": "fast MA 0 to 0.5 ATR from slow, price above the 200-bar line",
+      "n": 695,
+      "pct_up": 49.5,
+      "lo": 45.79,
+      "hi": 53.21,
+      "median_fwd": 0,
+      "lean": "no different from usual",
       "baseline_pct_up": 49.71,
       "horizon_bars": 12,
       "days_studied": 334,
-      "text": "This chart has looked like this 817 times before. 12 candles later, price was higher 54.96% of the time (this coin is higher 49.71% of the time in general), median move +0.1%."
+      "text": "This chart has looked like this 695 times before. 12 candles later, price was higher 49.5% of the time (this coin is higher 49.71% of the time in general), median move +0%."
     },
     "brake": null,
     "lastSignal": {
@@ -3039,18 +3039,11 @@
     "missedEntries": 0,
     "readiness": {
       "state": "already_crossed",
-      "distance": 0.1699146842527043,
-      "gap": 0.11991468425270431,
+      "distance": 0.3232038039355917,
+      "gap": 0.27320380393559174,
       "need": 0.05
     },
     "bars": [
-      [
-        1796389200000,
-        51984,
-        52733.48,
-        51753.67,
-        51892.86
-      ],
       [
         1796392800000,
         51889.83,
@@ -4303,12 +4296,19 @@
         47352.08,
         46942.54,
         47191.76
+      ],
+      [
+        1797037200000,
+        47184.62,
+        47645.01,
+        47145.37,
+        47468.01
       ]
     ],
     "sentiment": {
-      "polarity": -0.0489,
-      "n_mentions": 56,
-      "attention_z": -0.975,
+      "polarity": -0.0399,
+      "n_mentions": 51,
+      "attention_z": -1.27,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -4323,7 +4323,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      86,
       17,
       92,
       93,
@@ -4418,7 +4417,8 @@
       55,
       50,
       51,
-      56
+      56,
+      51
     ]
   },
   "btc_4h": {
@@ -4435,7 +4435,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 4.27% below slow MA — needs to cross above first, then clear 0%. Price is below the 200-bar trend filter (would block a buy even on a good cross).",
-      "ts": 1797040516066
+      "ts": 1797040831142
     },
     "outlook": {
       "key": "g2_dn",
@@ -5729,9 +5729,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0405,
-      "n_mentions": 114,
-      "attention_z": -0.491,
+      "polarity": -0.0302,
+      "n_mentions": 113,
+      "attention_z": -0.585,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -5746,7 +5746,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      116,
       32,
       122,
       119,
@@ -5841,7 +5840,8 @@
       114,
       108,
       113,
-      114
+      114,
+      113
     ]
   },
   "eth_4h": {
@@ -5858,7 +5858,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.90% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1797040516066
+      "ts": 1797040831142
     },
     "outlook": {
       "key": "g4_dn",
@@ -7152,9 +7152,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": 0.065,
-      "n_mentions": 39,
-      "attention_z": -1.356,
+      "polarity": 0.0603,
+      "n_mentions": 41,
+      "attention_z": -0.985,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -7199,7 +7199,6 @@
       "cooldownUntil": 1796184000000
     },
     "attention": [
-      49,
       7,
       48,
       51,
@@ -7294,62 +7293,56 @@
       39,
       39,
       40,
-      39
+      39,
+      41
     ]
   },
   "sol_1h": {
-    "lastBarTs": 1797033600000,
+    "lastBarTs": 1797037200000,
     "last": {
-      "price": 57.54,
-      "ts": 1797033600000,
-      "fast": 56.99199999999992,
-      "slow": 57.21999999999999,
+      "price": 57.58,
+      "ts": 1797037200000,
+      "fast": 57.29799999999993,
+      "slow": 57.177199999999964,
       "label": "MA gap",
       "aboveNote": "fast above slow",
       "belowNote": "fast below slow"
     },
     "explain": {
       "state": "watching",
-      "text": "fast MA 0.40% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1797040516066
+      "text": "MA just crossed up with a 0.21% gap (past the 0.2% trigger) — buying this check unless sentiment/trend blocks it.",
+      "ts": 1797040831142
     },
     "outlook": {
-      "key": "g4_dn",
+      "key": "g5_dn",
       "matched": true,
-      "label": "fast MA -0.5 to 0 ATR from slow, price below the 200-bar line",
-      "n": 556,
-      "pct_up": 52.88,
-      "lo": 48.72,
-      "hi": 56.99,
-      "median_fwd": 0.16,
-      "lean": "leans up",
+      "label": "fast MA 0 to 0.5 ATR from slow, price below the 200-bar line",
+      "n": 483,
+      "pct_up": 50.72,
+      "lo": 46.28,
+      "hi": 55.16,
+      "median_fwd": 0.02,
+      "lean": "no different from usual",
       "baseline_pct_up": 47.69,
       "horizon_bars": 12,
       "days_studied": 334,
-      "text": "This chart has looked like this 556 times before. 12 candles later, price was higher 52.88% of the time (this coin is higher 47.69% of the time in general), median move +0.16%."
+      "text": "This chart has looked like this 483 times before. 12 candles later, price was higher 50.72% of the time (this coin is higher 47.69% of the time in general), median move +0.02%."
     },
     "brake": null,
     "lastSignal": {
-      "ts": 1796734830448,
+      "ts": 1797040831142,
       "action": "buy",
-      "reason": "MA5>25 cross, gap 0.28% | sentiment off"
+      "reason": "MA5>25 cross, gap 0.21% | sentiment off"
     },
     "source": "binance.us",
     "missedEntries": 0,
     "readiness": {
-      "state": "approaching",
-      "distance": 0.5984620761972608,
-      "gap": -0.39846207619726076,
-      "need": 0.2
+      "state": "in_position",
+      "distance": -1,
+      "gap": null,
+      "need": null
     },
     "bars": [
-      [
-        1796389200000,
-        66.07,
-        66.76,
-        65.34,
-        65.92
-      ],
       [
         1796392800000,
         65.98,
@@ -8602,19 +8595,37 @@
         57.68,
         57.29,
         57.54
+      ],
+      [
+        1797037200000,
+        57.52,
+        57.84,
+        57.36,
+        57.58
       ]
     ],
     "sentiment": {
-      "polarity": -0.0685,
-      "n_mentions": 9,
-      "attention_z": -1.224,
+      "polarity": -0.0691,
+      "n_mentions": 8,
+      "attention_z": -1.45,
       "risk_flag": false,
       "risk_reasons": []
     },
     "broker": {
-      "cash": 9621.000099214281,
+      "cash": 7212.140996748494,
       "starting_cash": 10000,
-      "positions": {},
+      "positions": {
+        "SOLUSDT": {
+          "symbol": "SOLUSDT",
+          "qty": 41.77231720742567,
+          "entry_price": 57.60878999999999,
+          "entry_ts": 1797040831142,
+          "stop_loss": 56.36261838456838,
+          "take_profit": 59.40607242314743,
+          "entry_fee": 2.4064526498159715,
+          "reason": "MA5>25 cross, gap 0.21% | sentiment off"
+        }
+      },
       "trades": [
         {
           "symbol": "SOLUSDT",
@@ -8820,7 +8831,6 @@
       "cooldownUntil": 1796367600000
     },
     "attention": [
-      17,
       4,
       20,
       20,
@@ -8915,7 +8925,8 @@
       9,
       10,
       9,
-      9
+      9,
+      8
     ]
   },
   "ada_4h": {
@@ -8932,7 +8943,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.66% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797040516066
+      "ts": 1797040831142
     },
     "outlook": {
       "key": "g4_dn",
@@ -10226,9 +10237,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0375,
-      "n_mentions": 23,
-      "attention_z": 0.103,
+      "polarity": -0.0384,
+      "n_mentions": 22,
+      "attention_z": -0.122,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -10287,7 +10298,6 @@
       "cooldownUntil": 1796270400000
     },
     "attention": [
-      14,
       2,
       14,
       13,
@@ -10382,7 +10392,8 @@
       24,
       23,
       23,
-      23
+      23,
+      22
     ]
   },
   "xrp_4h": {
@@ -10399,7 +10410,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 1.26% below slow MA — needs to cross above first, then clear 0.1%.",
-      "ts": 1797040516066
+      "ts": 1797040831142
     },
     "outlook": {
       "key": "g3_dn",
@@ -11693,9 +11704,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0321,
-      "n_mentions": 34,
-      "attention_z": -1.603,
+      "polarity": -0.0159,
+      "n_mentions": 33,
+      "attention_z": -1.684,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -11796,7 +11807,6 @@
       "cooldownUntil": 1797019225318
     },
     "attention": [
-      52,
       9,
       52,
       50,
@@ -11891,7 +11901,8 @@
       35,
       37,
       36,
-      34
+      34,
+      33
     ]
   },
   "ltc_4h": {
@@ -11908,7 +11919,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA is 4.01% above slow (past the 0% bar), but there's no fresh cross right now — this only fires on the bar it first crosses. Price is below the 200-bar trend filter (would block a buy even on a good cross).",
-      "ts": 1797040516066
+      "ts": 1797040831142
     },
     "outlook": {
       "key": "g7_dn",
@@ -13204,7 +13215,7 @@
     "sentiment": {
       "polarity": -0.0642,
       "n_mentions": 6,
-      "attention_z": 1.106,
+      "attention_z": 1.084,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -13277,7 +13288,6 @@
       "cooldownUntil": 1791835200000
     },
     "attention": [
-      4,
       0,
       4,
       4,
@@ -13372,6 +13382,7 @@
       5,
       6,
       6,
+      6,
       6
     ]
   },
@@ -13389,7 +13400,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.05% above slow MA — needs a cross with the gap over 0.2% (0.15pts short).",
-      "ts": 1797040516066
+      "ts": 1797040831142
     },
     "outlook": {
       "key": "g5_dn",
@@ -13406,7 +13417,10 @@
       "days_studied": 500,
       "text": "This chart has looked like this 375 times before. 12 candles later, price was higher 45.87% of the time (this coin is higher 47.72% of the time in general), median move -0.39%."
     },
-    "brake": null,
+    "brake": {
+      "reason": "lawsuit: ‘No need to leave’: Women warned guides before Tahoe avalanche that killed 9, lawsuit alle",
+      "mentions": 29
+    },
     "lastSignal": {
       "ts": 1795478428326,
       "action": "buy",
@@ -14683,11 +14697,13 @@
       ]
     ],
     "sentiment": {
-      "polarity": 0.0125,
-      "n_mentions": 28,
-      "attention_z": 0.036,
-      "risk_flag": false,
-      "risk_reasons": []
+      "polarity": -0.0256,
+      "n_mentions": 29,
+      "attention_z": 0.271,
+      "risk_flag": true,
+      "risk_reasons": [
+        "lawsuit: ‘No need to leave’: Women warned guides before Tahoe avalanche that killed 9, lawsuit alle"
+      ]
     },
     "broker": {
       "cash": 9747.543331411413,
@@ -14744,7 +14760,6 @@
       "cooldownUntil": 1795550400000
     },
     "attention": [
-      21,
       0,
       22,
       21,
@@ -14839,15 +14854,16 @@
       29,
       29,
       28,
-      28
+      28,
+      29
     ]
   },
   "shib_1h": {
-    "lastBarTs": 1797033600000,
+    "lastBarTs": 1797037200000,
     "last": {
       "price": 0.00000324,
-      "ts": 1797033600000,
-      "fast": 0.000003221428571428569,
+      "ts": 1797037200000,
+      "fast": 0.000003231428571428569,
       "slow": 0.000003215499999999999,
       "label": "MA gap",
       "aboveNote": "fast above slow",
@@ -14855,23 +14871,23 @@
     },
     "explain": {
       "state": "watching",
-      "text": "fast MA 0.18% above slow MA — needs a cross with the gap over 0.2% (0.02pts short).",
-      "ts": 1797040516066
+      "text": "fast MA is 0.50% above slow (past the 0.2% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
+      "ts": 1797040831142
     },
     "outlook": {
-      "key": "g6_dn",
+      "key": "g7_dn",
       "matched": true,
-      "label": "fast MA 0.5 to 1 ATR from slow, price below the 200-bar line",
-      "n": 443,
-      "pct_up": 46.28,
-      "lo": 41.68,
-      "hi": 50.93,
+      "label": "fast MA 1 to 2 ATR from slow, price below the 200-bar line",
+      "n": 506,
+      "pct_up": 48.22,
+      "lo": 43.9,
+      "hi": 52.57,
       "median_fwd": 0,
       "lean": "no different from usual",
       "baseline_pct_up": 44.87,
       "horizon_bars": 12,
       "days_studied": 334,
-      "text": "This chart has looked like this 443 times before. 12 candles later, price was higher 46.28% of the time (this coin is higher 44.87% of the time in general), median move +0%."
+      "text": "This chart has looked like this 506 times before. 12 candles later, price was higher 48.22% of the time (this coin is higher 44.87% of the time in general), median move +0%."
     },
     "brake": null,
     "lastSignal": {
@@ -14883,18 +14899,11 @@
     "missedEntries": 0,
     "readiness": {
       "state": "already_crossed",
-      "distance": 0.3843747917452991,
-      "gap": 0.18437479174529905,
+      "distance": 0.6953684163759912,
+      "gap": 0.49536841637599127,
       "need": 0.2
     },
     "bars": [
-      [
-        1796389200000,
-        0.00000344,
-        0.00000344,
-        0.00000344,
-        0.00000344
-      ],
       [
         1796392800000,
         0.00000344,
@@ -16147,6 +16156,13 @@
         0.00000326,
         0.00000324,
         0.00000324
+      ],
+      [
+        1797037200000,
+        0.00000324,
+        0.00000324,
+        0.00000324,
+        0.00000324
       ]
     ],
     "sentiment": {
@@ -16279,7 +16295,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA is 1.98% above slow (past the 0% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
-      "ts": 1797040516066
+      "ts": 1797040831142
     },
     "outlook": {
       "key": "g6_dn",
@@ -17575,7 +17591,7 @@
     "sentiment": {
       "polarity": 0,
       "n_mentions": 1,
-      "attention_z": -1.124,
+      "attention_z": -1.101,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -17590,7 +17606,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      3,
       0,
       3,
       3,
@@ -17685,6 +17700,7 @@
       1,
       1,
       1,
+      1,
       1
     ]
   },
@@ -17702,7 +17718,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.41% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797040516066
+      "ts": 1797040831142
     },
     "outlook": {
       "key": "g3_dn",
@@ -18998,7 +19014,7 @@
     "sentiment": {
       "polarity": 0,
       "n_mentions": 3,
-      "attention_z": -0.393,
+      "attention_z": -0.38,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -19013,7 +19029,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      5,
       0,
       5,
       5,
@@ -19108,6 +19123,7 @@
       3,
       3,
       3,
+      3,
       3
     ]
   },
@@ -19125,7 +19141,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.00% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797040516066
+      "ts": 1797040831142
     },
     "outlook": {
       "key": "g4_dn",
@@ -20540,7 +20556,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.03% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797040516066
+      "ts": 1797040831142
     },
     "outlook": {
       "key": "g3_dn",
@@ -21836,7 +21852,7 @@
     "sentiment": {
       "polarity": 0,
       "n_mentions": 5,
-      "attention_z": -0.563,
+      "attention_z": -0.585,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -21851,7 +21867,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      3,
       0,
       3,
       3,
@@ -21946,14 +21961,15 @@
       5,
       5,
       6,
+      5,
       5
     ]
   },
   "toshi_1h": {
-    "lastBarTs": 1797033600000,
+    "lastBarTs": 1797037200000,
     "last": {
       "price": 0.00006227,
-      "ts": 1797033600000,
+      "ts": 1797037200000,
       "fast": 0.00006226999999999996,
       "slow": 0.00006226999999999993,
       "label": "MA gap",
@@ -21963,7 +21979,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.00% above slow MA — needs a cross with the gap over 0.2% (0.20pts short).",
-      "ts": 1797040516066
+      "ts": 1797040831142
     },
     "outlook": {
       "key": "g5_dn",
@@ -21995,13 +22011,6 @@
       "need": 0.2
     },
     "bars": [
-      [
-        1796389200000,
-        0.00008594,
-        0.00008594,
-        0.00008594,
-        0.00008594
-      ],
       [
         1796392800000,
         0.00008594,
@@ -23254,12 +23263,19 @@
         0.00006227,
         0.00006227,
         0.00006227
+      ],
+      [
+        1797037200000,
+        0.00006227,
+        0.00006227,
+        0.00006227,
+        0.00006227
       ]
     ],
     "sentiment": {
       "polarity": 0,
       "n_mentions": 1,
-      "attention_z": 1.043,
+      "attention_z": 1.021,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -23322,7 +23338,7 @@
       0,
       0,
       0,
-      0,
+      1,
       1,
       1,
       1,
