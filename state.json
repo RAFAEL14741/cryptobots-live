@@ -133,24 +133,24 @@
         "ts": 1796169636521
       }
     },
-    "lastCycleTs": 1797098118968,
+    "lastCycleTs": 1797098424807,
     "sentiment_gates_trades": false
   },
   "doge_1h": {
-    "lastBarTs": 1797091200000,
+    "lastBarTs": 1797094800000,
     "last": {
-      "price": 0.04792,
-      "ts": 1797091200000,
-      "fast": 0.04781714285714288,
-      "slow": 0.04766199999999996,
+      "price": 0.04787,
+      "ts": 1797094800000,
+      "fast": 0.047842857142857166,
+      "slow": 0.04769549999999996,
       "label": "MA gap",
       "aboveNote": "fast above slow",
       "belowNote": "fast below slow"
     },
     "explain": {
       "state": "watching",
-      "text": "fast MA is 0.33% above slow (past the 0.2% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
-      "ts": 1797098118968
+      "text": "fast MA is 0.31% above slow (past the 0.2% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
+      "ts": 1797098424807
     },
     "outlook": {
       "key": "g6_dn",
@@ -177,18 +177,11 @@
     "missedEntries": 0,
     "readiness": {
       "state": "already_crossed",
-      "distance": 0.5255063932334276,
-      "gap": 0.3255063932334276,
+      "distance": 0.5089539743942428,
+      "gap": 0.3089539743942429,
       "need": 0.2
     },
     "bars": [
-      [
-        1796446800000,
-        0.0458,
-        0.04704,
-        0.0458,
-        0.04625
-      ],
       [
         1796450400000,
         0.04622,
@@ -1441,6 +1434,13 @@
         0.04805,
         0.04792,
         0.04792
+      ],
+      [
+        1797094800000,
+        0.04792,
+        0.04792,
+        0.04776,
+        0.04787
       ]
     ],
     "sentiment": {
@@ -1461,7 +1461,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      1,
       2,
       2,
       2,
@@ -1556,6 +1555,7 @@
       0,
       0,
       0,
+      1,
       1
     ]
   },
@@ -1573,7 +1573,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 3.13% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797098118968
+      "ts": 1797098424807
     },
     "outlook": {
       "key": "g4_dn",
@@ -2869,7 +2869,7 @@
     "sentiment": {
       "polarity": 0,
       "n_mentions": 1,
-      "attention_z": -0.608,
+      "attention_z": -0.593,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -2900,7 +2900,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      3,
       4,
       4,
       4,
@@ -2995,24 +2994,25 @@
       0,
       0,
       0,
+      1,
       1
     ]
   },
   "btc_1h": {
-    "lastBarTs": 1797091200000,
+    "lastBarTs": 1797094800000,
     "last": {
-      "price": 47983.32,
-      "ts": 1797091200000,
-      "fast": 47780.91899999999,
-      "slow": 47367.52040000003,
+      "price": 47908.37,
+      "ts": 1797094800000,
+      "fast": 47822.981999999996,
+      "slow": 47414.02440000003,
       "label": "MA gap",
       "aboveNote": "fast above slow",
       "belowNote": "fast below slow"
     },
     "explain": {
       "state": "watching",
-      "text": "fast MA is 0.87% above slow (past the 0.05% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
-      "ts": 1797098118968
+      "text": "fast MA is 0.86% above slow (past the 0.05% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
+      "ts": 1797098424807
     },
     "outlook": {
       "key": "g7_up",
@@ -3029,7 +3029,10 @@
       "days_studied": 334,
       "text": "This chart has looked like this 686 times before. 12 candles later, price was higher 46.94% of the time (this coin is higher 49.71% of the time in general), median move -0.08%."
     },
-    "brake": null,
+    "brake": {
+      "reason": "exploit: Solana’s Hylo Protocol Hit by $5.19M Flash-Loan Exploit - Bitcoin News. &lt;a href=\"https:",
+      "mentions": 65
+    },
     "lastSignal": {
       "ts": 1797037226459,
       "action": "buy",
@@ -3039,18 +3042,11 @@
     "missedEntries": 0,
     "readiness": {
       "state": "already_crossed",
-      "distance": 0.9227469719946677,
-      "gap": 0.8727469719946677,
+      "distance": 0.9125245487492618,
+      "gap": 0.8625245487492618,
       "need": 0.05
     },
     "bars": [
-      [
-        1796446800000,
-        44568.44,
-        45265.92,
-        44203.63,
-        44310.01
-      ],
       [
         1796450400000,
         44312.56,
@@ -4303,14 +4299,23 @@
         48252.48,
         47928.75,
         47983.32
+      ],
+      [
+        1797094800000,
+        47982.32,
+        47984.68,
+        47795.44,
+        47908.37
       ]
     ],
     "sentiment": {
-      "polarity": -0.0172,
-      "n_mentions": 61,
-      "attention_z": 0.846,
-      "risk_flag": false,
-      "risk_reasons": []
+      "polarity": -0.0261,
+      "n_mentions": 65,
+      "attention_z": 1.123,
+      "risk_flag": true,
+      "risk_reasons": [
+        "exploit: Solana’s Hylo Protocol Hit by $5.19M Flash-Loan Exploit - Bitcoin News. &lt;a href=\"https:"
+      ]
     },
     "broker": {
       "cash": 10000,
@@ -4323,7 +4328,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      28,
       27,
       27,
       26,
@@ -4418,7 +4422,8 @@
       62,
       60,
       60,
-      61
+      61,
+      65
     ]
   },
   "btc_4h": {
@@ -4435,7 +4440,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 2.75% below slow MA — needs to cross above first, then clear 0%. Price is below the 200-bar trend filter (would block a buy even on a good cross).",
-      "ts": 1797098118968
+      "ts": 1797098424807
     },
     "outlook": {
       "key": "g2_dn",
@@ -4452,7 +4457,10 @@
       "days_studied": 500,
       "text": "This chart has looked like this 420 times before. 12 candles later, price was higher 49.52% of the time (this coin is higher 49.34% of the time in general), median move -0.01%."
     },
-    "brake": null,
+    "brake": {
+      "reason": "exploit: Solana’s Hylo Protocol Hit by $5.19M Flash-Loan Exploit - Bitcoin News. &lt;a href=\"https:",
+      "mentions": 97
+    },
     "lastSignal": {
       "ts": 1796155232581,
       "action": "skip",
@@ -5729,11 +5737,13 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.016,
-      "n_mentions": 94,
-      "attention_z": 1.569,
-      "risk_flag": false,
-      "risk_reasons": []
+      "polarity": -0.0199,
+      "n_mentions": 97,
+      "attention_z": 1.719,
+      "risk_flag": true,
+      "risk_reasons": [
+        "exploit: Solana’s Hylo Protocol Hit by $5.19M Flash-Loan Exploit - Bitcoin News. &lt;a href=\"https:"
+      ]
     },
     "broker": {
       "cash": 10000,
@@ -5746,7 +5756,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      55,
       50,
       49,
       49,
@@ -5841,7 +5850,8 @@
       92,
       91,
       89,
-      94
+      94,
+      97
     ]
   },
   "eth_4h": {
@@ -5858,7 +5868,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.73% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1797098118968
+      "ts": 1797098424807
     },
     "outlook": {
       "key": "g4_dn",
@@ -7153,8 +7163,8 @@
     ],
     "sentiment": {
       "polarity": 0,
-      "n_mentions": 12,
-      "attention_z": -0.342,
+      "n_mentions": 11,
+      "attention_z": -0.635,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -7199,7 +7209,6 @@
       "cooldownUntil": 1796184000000
     },
     "attention": [
-      17,
       18,
       18,
       16,
@@ -7294,43 +7303,44 @@
       12,
       12,
       12,
-      12
+      12,
+      11
     ]
   },
   "sol_1h": {
-    "lastBarTs": 1797091200000,
+    "lastBarTs": 1797094800000,
     "last": {
-      "price": 57.89,
-      "ts": 1797091200000,
-      "fast": 57.95999999999992,
-      "slow": 57.490399999999994,
+      "price": 57.79,
+      "ts": 1797094800000,
+      "fast": 57.933999999999926,
+      "slow": 57.52759999999998,
       "label": "MA gap",
       "aboveNote": "fast above slow",
       "belowNote": "fast below slow"
     },
     "explain": {
       "state": "in_position",
-      "text": "holding since $57.6088 — now +0.49%. watching for the 5/25 MA to cross back down (gap 0.82% now). Stop $56.3626, target $59.4061.",
-      "ts": 1797098118968
+      "text": "holding since $57.6088 — now +0.31%. watching for the 5/25 MA to cross back down (gap 0.71% now). Stop $56.3626, target $59.4061.",
+      "ts": 1797098424807
     },
     "outlook": {
-      "key": "g7_dn",
+      "key": "g6_dn",
       "matched": true,
-      "label": "fast MA 1 to 2 ATR from slow, price below the 200-bar line",
-      "n": 484,
-      "pct_up": 45.04,
-      "lo": 40.67,
-      "hi": 49.5,
-      "median_fwd": -0.15,
+      "label": "fast MA 0.5 to 1 ATR from slow, price below the 200-bar line",
+      "n": 426,
+      "pct_up": 48.12,
+      "lo": 43.42,
+      "hi": 52.86,
+      "median_fwd": -0.03,
       "lean": "no different from usual",
       "baseline_pct_up": 47.69,
       "horizon_bars": 12,
       "days_studied": 334,
-      "text": "This chart has looked like this 484 times before. 12 candles later, price was higher 45.04% of the time (this coin is higher 47.69% of the time in general), median move -0.15%."
+      "text": "This chart has looked like this 426 times before. 12 candles later, price was higher 48.12% of the time (this coin is higher 47.69% of the time in general), median move -0.03%."
     },
     "brake": {
-      "reason": "exploit: Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploi",
-      "mentions": 10
+      "reason": "exploit: Solana’s Hylo Protocol Hit by $5.19M Flash-Loan Exploit - Bitcoin News. &lt;a href=\"https:",
+      "mentions": 11
     },
     "lastSignal": {
       "ts": 1797040831142,
@@ -7346,13 +7356,6 @@
       "need": null
     },
     "bars": [
-      [
-        1796446800000,
-        56.97,
-        57.89,
-        56.86,
-        57.06
-      ],
       [
         1796450400000,
         57.06,
@@ -8605,14 +8608,22 @@
         58.15,
         57.79,
         57.89
+      ],
+      [
+        1797094800000,
+        57.91,
+        57.91,
+        57.69,
+        57.79
       ]
     ],
     "sentiment": {
-      "polarity": -0.0783,
-      "n_mentions": 10,
-      "attention_z": 1.541,
+      "polarity": -0.1514,
+      "n_mentions": 11,
+      "attention_z": 1.987,
       "risk_flag": true,
       "risk_reasons": [
+        "exploit: Solana’s Hylo Protocol Hit by $5.19M Flash-Loan Exploit - Bitcoin News. &lt;a href=\"https:",
         "exploit: Attacker nets about $5.19 million from Solana protocol Hylo in 12-second flash loan exploi"
       ]
     },
@@ -8840,7 +8851,6 @@
       5,
       5,
       5,
-      5,
       6,
       1,
       6,
@@ -8931,7 +8941,8 @@
       9,
       9,
       10,
-      10
+      10,
+      11
     ]
   },
   "ada_4h": {
@@ -8948,7 +8959,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.84% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797098118968
+      "ts": 1797098424807
     },
     "outlook": {
       "key": "g4_dn",
@@ -10244,7 +10255,7 @@
     "sentiment": {
       "polarity": 0,
       "n_mentions": 19,
-      "attention_z": 1.192,
+      "attention_z": 1.17,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -10303,7 +10314,6 @@
       "cooldownUntil": 1796270400000
     },
     "attention": [
-      13,
       12,
       11,
       11,
@@ -10398,6 +10408,7 @@
       20,
       20,
       19,
+      19,
       19
     ]
   },
@@ -10415,7 +10426,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 1.70% below slow MA — needs to cross above first, then clear 0.1%.",
-      "ts": 1797098118968
+      "ts": 1797098424807
     },
     "outlook": {
       "key": "g3_dn",
@@ -11711,7 +11722,7 @@
     "sentiment": {
       "polarity": -0.0685,
       "n_mentions": 17,
-      "attention_z": 1.836,
+      "attention_z": 1.784,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -11813,7 +11824,6 @@
     },
     "attention": [
       10,
-      10,
       9,
       9,
       9,
@@ -11907,6 +11917,7 @@
       18,
       17,
       18,
+      17,
       17
     ]
   },
@@ -11924,7 +11935,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA is 3.85% above slow (past the 0% bar), but there's no fresh cross right now — this only fires on the bar it first crosses. Price is below the 200-bar trend filter (would block a buy even on a good cross).",
-      "ts": 1797098118968
+      "ts": 1797098424807
     },
     "outlook": {
       "key": "g7_dn",
@@ -13220,7 +13231,7 @@
     "sentiment": {
       "polarity": 0,
       "n_mentions": 1,
-      "attention_z": -0.772,
+      "attention_z": -0.759,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -13298,7 +13309,6 @@
       2,
       2,
       2,
-      2,
       0,
       2,
       2,
@@ -13378,6 +13388,7 @@
       1,
       1,
       0,
+      1,
       1,
       1,
       1,
@@ -13405,7 +13416,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.22% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1797098118968
+      "ts": 1797098424807
     },
     "outlook": {
       "key": "g4_dn",
@@ -14699,9 +14710,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": 0.0102,
-      "n_mentions": 20,
-      "attention_z": 0.574,
+      "polarity": 0.011,
+      "n_mentions": 18,
+      "attention_z": 0.074,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -14760,7 +14771,6 @@
       "cooldownUntil": 1795550400000
     },
     "attention": [
-      16,
       14,
       14,
       14,
@@ -14855,39 +14865,40 @@
       18,
       20,
       20,
-      20
+      20,
+      18
     ]
   },
   "shib_1h": {
-    "lastBarTs": 1797091200000,
+    "lastBarTs": 1797094800000,
     "last": {
       "price": 0.00000326,
-      "ts": 1797091200000,
-      "fast": 0.0000032457142857142827,
-      "slow": 0.0000032425000000000083,
+      "ts": 1797094800000,
+      "fast": 0.0000032485714285714256,
+      "slow": 0.0000032435000000000084,
       "label": "MA gap",
       "aboveNote": "fast above slow",
       "belowNote": "fast below slow"
     },
     "explain": {
       "state": "watching",
-      "text": "fast MA 0.10% above slow MA — needs a cross with the gap over 0.2% (0.10pts short).",
-      "ts": 1797098118968
+      "text": "fast MA 0.16% above slow MA — needs a cross with the gap over 0.2% (0.04pts short).",
+      "ts": 1797098424807
     },
     "outlook": {
-      "key": "g6_up",
+      "key": "g7_up",
       "matched": true,
-      "label": "fast MA 0.5 to 1 ATR from slow, price above the 200-bar line",
-      "n": 424,
-      "pct_up": 34.67,
-      "lo": 30.3,
-      "hi": 39.32,
-      "median_fwd": -0.58,
+      "label": "fast MA 1 to 2 ATR from slow, price above the 200-bar line",
+      "n": 645,
+      "pct_up": 38.29,
+      "lo": 34.62,
+      "hi": 42.1,
+      "median_fwd": -0.5,
       "lean": "leans down",
       "baseline_pct_up": 44.87,
       "horizon_bars": 12,
       "days_studied": 334,
-      "text": "This chart has looked like this 424 times before. 12 candles later, price was higher 34.67% of the time (this coin is higher 44.87% of the time in general), median move -0.58%."
+      "text": "This chart has looked like this 645 times before. 12 candles later, price was higher 38.29% of the time (this coin is higher 44.87% of the time in general), median move -0.5%."
     },
     "brake": null,
     "lastSignal": {
@@ -14899,18 +14910,11 @@
     "missedEntries": 0,
     "readiness": {
       "state": "already_crossed",
-      "distance": 0.29912986011640286,
-      "gap": 0.09912986011640282,
+      "distance": 0.35635666938237004,
+      "gap": 0.15635666938237003,
       "need": 0.2
     },
     "bars": [
-      [
-        1796446800000,
-        0.00000298,
-        0.00000302,
-        0.00000298,
-        0.00000302
-      ],
       [
         1796450400000,
         0.00000302,
@@ -16163,12 +16167,19 @@
         0.00000326,
         0.00000326,
         0.00000326
+      ],
+      [
+        1797094800000,
+        0.00000326,
+        0.00000326,
+        0.00000326,
+        0.00000326
       ]
     ],
     "sentiment": {
       "polarity": 0.4472,
       "n_mentions": 1,
-      "attention_z": 0.979,
+      "attention_z": 0.959,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -16228,7 +16239,7 @@
       0,
       0,
       0,
-      0,
+      1,
       1,
       1,
       1,
@@ -16295,7 +16306,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA is 2.33% above slow (past the 0% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
-      "ts": 1797098118968
+      "ts": 1797098424807
     },
     "outlook": {
       "key": "g7_dn",
@@ -17591,7 +17602,7 @@
     "sentiment": {
       "polarity": 0,
       "n_mentions": 1,
-      "attention_z": 1.382,
+      "attention_z": 1.35,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -17666,7 +17677,6 @@
       0,
       0,
       0,
-      0,
       1,
       1,
       1,
@@ -17691,6 +17701,7 @@
       1,
       1,
       0,
+      1,
       1,
       1,
       1,
@@ -17718,7 +17729,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 1.23% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797098118968
+      "ts": 1797098424807
     },
     "outlook": {
       "key": "g1_dn",
@@ -19133,7 +19144,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.00% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797098118968
+      "ts": 1797098424807
     },
     "outlook": {
       "key": "g4_dn",
@@ -20548,7 +20559,7 @@
     "explain": {
       "state": "watching",
       "text": "MA just crossed up with a 0.02% gap (past the 0% trigger) — buying this check unless sentiment/trend blocks it.",
-      "ts": 1797098118968
+      "ts": 1797098424807
     },
     "outlook": {
       "key": "g6_dn",
@@ -21859,7 +21870,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      1,
       0,
       0,
       0,
@@ -21950,6 +21960,7 @@
       2,
       2,
       2,
+      1,
       1,
       1,
       1,
@@ -21958,10 +21969,10 @@
     ]
   },
   "toshi_1h": {
-    "lastBarTs": 1797091200000,
+    "lastBarTs": 1797094800000,
     "last": {
       "price": 0.00006227,
-      "ts": 1797091200000,
+      "ts": 1797094800000,
       "fast": 0.00006226999999999992,
       "slow": 0.00006226999999999989,
       "label": "MA gap",
@@ -21971,7 +21982,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.00% above slow MA — needs a cross with the gap over 0.2% (0.20pts short).",
-      "ts": 1797098118968
+      "ts": 1797098424807
     },
     "outlook": {
       "key": "g5_dn",
@@ -22003,13 +22014,6 @@
       "need": 0.2
     },
     "bars": [
-      [
-        1796446800000,
-        0.00006001,
-        0.00006001,
-        0.00006001,
-        0.00006001
-      ],
       [
         1796450400000,
         0.00006001,
@@ -23258,6 +23262,13 @@
       ],
       [
         1797091200000,
+        0.00006227,
+        0.00006227,
+        0.00006227,
+        0.00006227
+      ],
+      [
+        1797094800000,
         0.00006227,
         0.00006227,
         0.00006227,
