@@ -133,7 +133,7 @@
         "ts": 1796169636521
       }
     },
-    "lastCycleTs": 1797145824219,
+    "lastCycleTs": 1797146121836,
     "sentiment_gates_trades": false
   },
   "doge_1h": {
@@ -150,7 +150,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA is 0.57% above slow (past the 0.2% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
-      "ts": 1797145824219
+      "ts": 1797146121836
     },
     "outlook": {
       "key": "g6_up",
@@ -1446,7 +1446,7 @@
     "sentiment": {
       "polarity": 0,
       "n_mentions": 1,
-      "attention_z": -0.772,
+      "attention_z": -0.758,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -1465,7 +1465,6 @@
       4,
       4,
       4,
-      4,
       3,
       3,
       3,
@@ -1542,6 +1541,7 @@
       1,
       1,
       0,
+      1,
       1,
       1,
       1,
@@ -1573,7 +1573,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 3.49% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797145824219
+      "ts": 1797146121836
     },
     "outlook": {
       "key": "g3_dn",
@@ -2930,7 +2930,6 @@
       4,
       4,
       4,
-      4,
       0,
       4,
       4,
@@ -2981,6 +2980,7 @@
       4,
       4,
       0,
+      4,
       4,
       4,
       4,
@@ -3012,7 +3012,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA is 0.30% above slow (past the 0.05% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
-      "ts": 1797145824219
+      "ts": 1797146121836
     },
     "outlook": {
       "key": "g5_up",
@@ -4306,9 +4306,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0852,
-      "n_mentions": 19,
-      "attention_z": -1.157,
+      "polarity": -0.0493,
+      "n_mentions": 18,
+      "attention_z": -1.224,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -4323,7 +4323,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      53,
       52,
       54,
       53,
@@ -4418,7 +4417,8 @@
       25,
       22,
       20,
-      19
+      19,
+      18
     ]
   },
   "btc_4h": {
@@ -4435,7 +4435,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 2.15% below slow MA — needs to cross above first, then clear 0%. Price is below the 200-bar trend filter (would block a buy even on a good cross).",
-      "ts": 1797145824219
+      "ts": 1797146121836
     },
     "outlook": {
       "key": "g2_dn",
@@ -5729,9 +5729,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0471,
+      "polarity": -0.0363,
       "n_mentions": 57,
-      "attention_z": -0.976,
+      "attention_z": -0.957,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -5746,7 +5746,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      102,
       101,
       104,
       103,
@@ -5841,6 +5840,7 @@
       64,
       61,
       60,
+      57,
       57
     ]
   },
@@ -5858,7 +5858,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.11% above slow MA — needs a cross with the gap over 0.2% (0.09pts short).",
-      "ts": 1797145824219
+      "ts": 1797146121836
     },
     "outlook": {
       "key": "g5_dn",
@@ -7152,9 +7152,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0144,
-      "n_mentions": 15,
-      "attention_z": 0.29,
+      "polarity": -0.0127,
+      "n_mentions": 16,
+      "attention_z": 0.586,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -7199,7 +7199,6 @@
       "cooldownUntil": 1796184000000
     },
     "attention": [
-      11,
       12,
       12,
       11,
@@ -7294,7 +7293,8 @@
       13,
       15,
       16,
-      15
+      15,
+      16
     ]
   },
   "sol_1h": {
@@ -7311,7 +7311,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.13% above slow MA — needs a cross with the gap over 0.2% (0.07pts short).",
-      "ts": 1797145824219
+      "ts": 1797146121836
     },
     "outlook": {
       "key": "g5_dn",
@@ -7328,7 +7328,10 @@
       "days_studied": 334,
       "text": "This chart has looked like this 483 times before. 12 candles later, price was higher 50.72% of the time (this coin is higher 47.69% of the time in general), median move +0.02%."
     },
-    "brake": null,
+    "brake": {
+      "reason": "exploit: Hylo offers 10% bounty to recover funds after $9.86M Solana exploit. The protocol asked fo",
+      "mentions": 4
+    },
     "lastSignal": {
       "ts": 1797112825899,
       "action": "close",
@@ -8605,11 +8608,13 @@
       ]
     ],
     "sentiment": {
-      "polarity": 0,
+      "polarity": -0.0523,
       "n_mentions": 4,
-      "attention_z": -1.29,
-      "risk_flag": false,
-      "risk_reasons": []
+      "attention_z": -1.266,
+      "risk_flag": true,
+      "risk_reasons": [
+        "exploit: Hylo offers 10% bounty to recover funds after $9.86M Solana exploit. The protocol asked fo"
+      ]
     },
     "broker": {
       "cash": 9613.78434913987,
@@ -8834,7 +8839,6 @@
       "cooldownUntil": 1797120025899
     },
     "attention": [
-      7,
       9,
       8,
       9,
@@ -8929,6 +8933,7 @@
       3,
       4,
       5,
+      4,
       4
     ]
   },
@@ -8946,7 +8951,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 1.15% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797145824219
+      "ts": 1797146121836
     },
     "outlook": {
       "key": "g3_dn",
@@ -10242,7 +10247,7 @@
     "sentiment": {
       "polarity": 0,
       "n_mentions": 5,
-      "attention_z": -1.17,
+      "attention_z": -1.148,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -10301,7 +10306,6 @@
       "cooldownUntil": 1796270400000
     },
     "attention": [
-      17,
       19,
       18,
       19,
@@ -10396,6 +10400,7 @@
       5,
       5,
       5,
+      5,
       5
     ]
   },
@@ -10413,7 +10418,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 1.48% below slow MA — needs to cross above first, then clear 0.1%.",
-      "ts": 1797145824219
+      "ts": 1797146121836
     },
     "outlook": {
       "key": "g3_dn",
@@ -11709,7 +11714,7 @@
     "sentiment": {
       "polarity": 0.0307,
       "n_mentions": 22,
-      "attention_z": -0.418,
+      "attention_z": -0.42,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -11811,7 +11816,6 @@
     },
     "attention": [
       23,
-      23,
       22,
       22,
       23,
@@ -11905,6 +11909,7 @@
       24,
       24,
       23,
+      22,
       22
     ]
   },
@@ -11922,7 +11927,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA is 4.12% above slow (past the 0% bar), but there's no fresh cross right now — this only fires on the bar it first crosses. Price is below the 200-bar trend filter (would block a buy even on a good cross).",
-      "ts": 1797145824219
+      "ts": 1797146121836
     },
     "outlook": {
       "key": "g7_dn",
@@ -13218,7 +13223,7 @@
     "sentiment": {
       "polarity": 0,
       "n_mentions": 1,
-      "attention_z": 0.572,
+      "attention_z": 0.609,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -13293,7 +13298,6 @@
     "attention": [
       2,
       2,
-      2,
       1,
       1,
       1,
@@ -13372,6 +13376,7 @@
       1,
       1,
       0,
+      1,
       1,
       1,
       1,
@@ -13403,7 +13408,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.17% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1797145824219
+      "ts": 1797146121836
     },
     "outlook": {
       "key": "g4_dn",
@@ -13422,7 +13427,7 @@
     },
     "brake": {
       "reason": "lawsuit: Family of backcountry skier killed in California avalanche files lawsuit against guides - ",
-      "mentions": 56
+      "mentions": 55
     },
     "lastSignal": {
       "ts": 1795478428326,
@@ -14700,9 +14705,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.079,
-      "n_mentions": 56,
-      "attention_z": 1.457,
+      "polarity": -0.0749,
+      "n_mentions": 55,
+      "attention_z": 1.343,
       "risk_flag": true,
       "risk_reasons": [
         "lawsuit: Family of backcountry skier killed in California avalanche files lawsuit against guides - ",
@@ -14767,7 +14772,6 @@
       "cooldownUntil": 1795550400000
     },
     "attention": [
-      30,
       28,
       29,
       28,
@@ -14862,7 +14866,8 @@
       56,
       55,
       56,
-      56
+      56,
+      55
     ]
   },
   "shib_1h": {
@@ -14879,7 +14884,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.23% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1797145824219
+      "ts": 1797146121836
     },
     "outlook": {
       "key": "g3_up",
@@ -16175,7 +16180,7 @@
     "sentiment": {
       "polarity": 0,
       "n_mentions": 0,
-      "attention_z": -0.77,
+      "attention_z": -0.753,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -16190,7 +16195,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      2,
       2,
       2,
       2,
@@ -16285,6 +16289,7 @@
       0,
       0,
       0,
+      0,
       0
     ]
   },
@@ -16302,7 +16307,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA is 1.19% above slow (past the 0% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
-      "ts": 1797145824219
+      "ts": 1797146121836
     },
     "outlook": {
       "key": "g6_dn",
@@ -17598,7 +17603,7 @@
     "sentiment": {
       "polarity": 0,
       "n_mentions": 1,
-      "attention_z": -0.954,
+      "attention_z": -0.937,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -17615,7 +17620,6 @@
     "attention": [
       2,
       2,
-      2,
       3,
       3,
       3,
@@ -17694,6 +17698,7 @@
       1,
       1,
       0,
+      1,
       1,
       1,
       1,
@@ -17725,7 +17730,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 1.27% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797145824219
+      "ts": 1797146121836
     },
     "outlook": {
       "key": "g1_dn",
@@ -19140,7 +19145,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.00% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797145824219
+      "ts": 1797146121836
     },
     "outlook": {
       "key": "g4_dn",
@@ -20555,7 +20560,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA is 0.10% above slow (past the 0% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
-      "ts": 1797145824219
+      "ts": 1797146121836
     },
     "outlook": {
       "key": "g9_dn",
@@ -21851,7 +21856,7 @@
     "sentiment": {
       "polarity": 0,
       "n_mentions": 4,
-      "attention_z": -0.2,
+      "attention_z": -0.212,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -21866,7 +21871,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      2,
       2,
       2,
       2,
@@ -21961,6 +21965,7 @@
       5,
       4,
       4,
+      4,
       4
     ]
   },
@@ -21978,7 +21983,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.00% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1797145824219
+      "ts": 1797146121836
     },
     "outlook": {
       "key": "g5_up",
