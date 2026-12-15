@@ -21,13 +21,13 @@
       "rss:https://ambcrypto.com/feed/": "ok",
       "rss:https://coinjournal.net/feed/": "ok",
       "rss:https://zycrypto.com/feed/": "ok",
-      "rss:https://news.google.com/rss/search?q=%22doge%22%20OR%20%22dogecoin%22%20OR%20%22doge%22%20OR%20%22btc%22%20OR%20%22bitcoin%22&hl=en-US&gl=US&ceid=US:en": "ok",
-      "rss:https://news.google.com/rss/search?q=%22btc%22%20OR%20%22eth%22%20OR%20%22ethereum%22%20OR%20%22eth%22%20OR%20%22sol%22&hl=en-US&gl=US&ceid=US:en": "ok",
-      "rss:https://news.google.com/rss/search?q=%22solana%22%20OR%20%22sol%22%20OR%20%22ada%22%20OR%20%22cardano%22%20OR%20%22ada%22&hl=en-US&gl=US&ceid=US:en": "ok",
-      "rss:https://news.google.com/rss/search?q=%22xrp%22%20OR%20%22ripple%22%20OR%20%22xrp%22%20OR%20%22ltc%22%20OR%20%22litecoin%22&hl=en-US&gl=US&ceid=US:en": "ok",
-      "rss:https://news.google.com/rss/search?q=%22ltc%22%20OR%20%22avax%22%20OR%20%22avalanche%22%20OR%20%22avax%22%20OR%20%22shib%22&hl=en-US&gl=US&ceid=US:en": "ok",
-      "rss:https://news.google.com/rss/search?q=%22pepe%22%20OR%20%22bonk%22%20OR%20%22mew%22%20OR%20%22brett%22%20OR%20%22toshi%22&hl=en-US&gl=US&ceid=US:en": "ok",
-      "rss:https://news.google.com/rss/search?q=crypto%20hack%20OR%20exploit%20OR%20rugpull%20OR%20delisting%20OR%20%22trading%20halted%22&hl=en-US&gl=US&ceid=US:en": "ok",
+      "rss:https://news.google.com/rss/search?q=%22doge%22%20OR%20%22dogecoin%22%20OR%20%22doge%22%20OR%20%22btc%22%20OR%20%22bitcoin%22&hl=en-US&gl=US&ceid=US:en": "rss 503",
+      "rss:https://news.google.com/rss/search?q=%22btc%22%20OR%20%22eth%22%20OR%20%22ethereum%22%20OR%20%22eth%22%20OR%20%22sol%22&hl=en-US&gl=US&ceid=US:en": "rss 503",
+      "rss:https://news.google.com/rss/search?q=%22solana%22%20OR%20%22sol%22%20OR%20%22ada%22%20OR%20%22cardano%22%20OR%20%22ada%22&hl=en-US&gl=US&ceid=US:en": "rss 503",
+      "rss:https://news.google.com/rss/search?q=%22xrp%22%20OR%20%22ripple%22%20OR%20%22xrp%22%20OR%20%22ltc%22%20OR%20%22litecoin%22&hl=en-US&gl=US&ceid=US:en": "rss 503",
+      "rss:https://news.google.com/rss/search?q=%22ltc%22%20OR%20%22avax%22%20OR%20%22avalanche%22%20OR%20%22avax%22%20OR%20%22shib%22&hl=en-US&gl=US&ceid=US:en": "rss 429",
+      "rss:https://news.google.com/rss/search?q=%22pepe%22%20OR%20%22bonk%22%20OR%20%22mew%22%20OR%20%22brett%22%20OR%20%22toshi%22&hl=en-US&gl=US&ceid=US:en": "rss 503",
+      "rss:https://news.google.com/rss/search?q=crypto%20hack%20OR%20exploit%20OR%20rugpull%20OR%20delisting%20OR%20%22trading%20halted%22&hl=en-US&gl=US&ceid=US:en": "rss 503",
       "data:doge_1h": "ok:binance.us",
       "data:doge_1d": "ok:binance.us",
       "data:btc_1h": "ok:binance.us",
@@ -133,7 +133,7 @@
         "ts": 1796169636521
       }
     },
-    "lastCycleTs": 1797366316713,
+    "lastCycleTs": 1797366630347,
     "sentiment_gates_trades": false
   },
   "doge_1h": {
@@ -150,7 +150,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.18% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1797366316713
+      "ts": 1797366630347
     },
     "outlook": {
       "key": "g4_dn",
@@ -167,10 +167,7 @@
       "days_studied": 334,
       "text": "This chart has looked like this 940 times before. 12 candles later, price was higher 50.43% of the time (this coin is higher 46.62% of the time in general), median move +0.02%."
     },
-    "brake": {
-      "reason": "lawsuit: Federal government agrees to settle lawsuit against Trump administration's mass DOGE layof",
-      "mentions": 9
-    },
+    "brake": null,
     "lastSignal": {
       "ts": 1796821233290,
       "action": "buy",
@@ -1447,13 +1444,11 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.037,
-      "n_mentions": 9,
-      "attention_z": 1.91,
-      "risk_flag": true,
-      "risk_reasons": [
-        "lawsuit: Federal government agrees to settle lawsuit against Trump administration's mass DOGE layof"
-      ]
+      "polarity": 0,
+      "n_mentions": 0,
+      "attention_z": -2.16,
+      "risk_flag": false,
+      "risk_reasons": []
     },
     "broker": {
       "cash": 10000,
@@ -1476,7 +1471,6 @@
       3,
       3,
       3,
-      3,
       2,
       3,
       3,
@@ -1561,7 +1555,8 @@
       9,
       8,
       9,
-      9
+      9,
+      0
     ]
   },
   "doge_1d": {
@@ -1578,7 +1573,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 4.37% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797366316713
+      "ts": 1797366630347
     },
     "outlook": {
       "key": "g3_dn",
@@ -1595,10 +1590,7 @@
       "days_studied": 1199,
       "text": "This chart has looked like this 158 times before. 12 candles later, price was higher 42.41% of the time (this coin is higher 44.78% of the time in general), median move -1.57%."
     },
-    "brake": {
-      "reason": "lawsuit: Federal government agrees to settle lawsuit against Trump administration's mass DOGE layof",
-      "mentions": 14
-    },
+    "brake": null,
     "lastSignal": {
       "ts": 1789689632090,
       "action": "buy",
@@ -2875,13 +2867,11 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0639,
-      "n_mentions": 14,
-      "attention_z": 1.731,
-      "risk_flag": true,
-      "risk_reasons": [
-        "lawsuit: Federal government agrees to settle lawsuit against Trump administration's mass DOGE layof"
-      ]
+      "polarity": -0.1483,
+      "n_mentions": 1,
+      "attention_z": -5,
+      "risk_flag": false,
+      "risk_reasons": []
     },
     "broker": {
       "cash": 10146.87116641077,
@@ -2910,7 +2900,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      10,
       10,
       10,
       9,
@@ -3005,7 +2994,8 @@
       14,
       12,
       14,
-      14
+      14,
+      1
     ]
   },
   "btc_1h": {
@@ -3022,7 +3012,7 @@
     "explain": {
       "state": "watching",
       "text": "MA just crossed up with a 0.08% gap (past the 0.05% trigger) — buying this check unless sentiment/trend blocks it.",
-      "ts": 1797366316713
+      "ts": 1797366630347
     },
     "outlook": {
       "key": "g5_dn",
@@ -4316,9 +4306,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0487,
-      "n_mentions": 74,
-      "attention_z": 0.735,
+      "polarity": -0.0696,
+      "n_mentions": 15,
+      "attention_z": -5,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -4333,7 +4323,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      56,
       63,
       68,
       66,
@@ -4428,7 +4417,8 @@
       73,
       76,
       72,
-      74
+      74,
+      15
     ]
   },
   "btc_4h": {
@@ -4445,7 +4435,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 4.42% below slow MA — needs to cross above first, then clear 0%. Price is below the 200-bar trend filter (would block a buy even on a good cross).",
-      "ts": 1797366316713
+      "ts": 1797366630347
     },
     "outlook": {
       "key": "g1_dn",
@@ -5739,9 +5729,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0371,
-      "n_mentions": 112,
-      "attention_z": 1.696,
+      "polarity": -0.0501,
+      "n_mentions": 26,
+      "attention_z": -5,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -5756,7 +5746,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      80,
       90,
       93,
       91,
@@ -5851,7 +5840,8 @@
       110,
       114,
       106,
-      112
+      112,
+      26
     ]
   },
   "eth_4h": {
@@ -5868,7 +5858,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 3.49% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1797366316713
+      "ts": 1797366630347
     },
     "outlook": {
       "key": "g2_dn",
@@ -5885,10 +5875,7 @@
       "days_studied": 500,
       "text": "This chart has looked like this 287 times before. 12 candles later, price was higher 58.19% of the time (this coin is higher 51.35% of the time in general), median move +0.65%."
     },
-    "brake": {
-      "reason": "hack: Crypto hack losses hit $9.6B as Binance hacker dumps another $38M in ETH - Crypto News. &l",
-      "mentions": 52
-    },
+    "brake": null,
     "lastSignal": {
       "ts": 1796155232581,
       "action": "update_stop",
@@ -7165,13 +7152,11 @@
       ]
     ],
     "sentiment": {
-      "polarity": 0.0403,
-      "n_mentions": 52,
-      "attention_z": 0.641,
-      "risk_flag": true,
-      "risk_reasons": [
-        "hack: Crypto hack losses hit $9.6B as Binance hacker dumps another $38M in ETH - Crypto News. &l"
-      ]
+      "polarity": 0.1282,
+      "n_mentions": 8,
+      "attention_z": -5,
+      "risk_flag": false,
+      "risk_reasons": []
     },
     "broker": {
       "cash": 9884.378043051409,
@@ -7214,7 +7199,6 @@
       "cooldownUntil": 1796184000000
     },
     "attention": [
-      46,
       43,
       44,
       46,
@@ -7309,7 +7293,8 @@
       52,
       55,
       53,
-      52
+      52,
+      8
     ]
   },
   "sol_1h": {
@@ -7326,7 +7311,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.17% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1797366316713
+      "ts": 1797366630347
     },
     "outlook": {
       "key": "g4_dn",
@@ -7343,10 +7328,7 @@
       "days_studied": 334,
       "text": "This chart has looked like this 556 times before. 12 candles later, price was higher 52.88% of the time (this coin is higher 47.69% of the time in general), median move +0.16%."
     },
-    "brake": {
-      "reason": "exploit: Hylo Exploit: How $9.86M Was Lost on Solana in 12 Seconds - Memeburn. &lt;a href=\"https://",
-      "mentions": 14
-    },
+    "brake": null,
     "lastSignal": {
       "ts": 1797246030949,
       "action": "close",
@@ -8623,13 +8605,11 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.04,
-      "n_mentions": 14,
-      "attention_z": -2.672,
-      "risk_flag": true,
-      "risk_reasons": [
-        "exploit: Hylo Exploit: How $9.86M Was Lost on Solana in 12 Seconds - Memeburn. &lt;a href=\"https://"
-      ]
+      "polarity": 0,
+      "n_mentions": 0,
+      "attention_z": -5,
+      "risk_flag": false,
+      "risk_reasons": []
     },
     "broker": {
       "cash": 9582.11966112452,
@@ -8870,7 +8850,6 @@
     "attention": [
       19,
       19,
-      19,
       18,
       20,
       19,
@@ -8963,7 +8942,8 @@
       15,
       15,
       14,
-      14
+      14,
+      0
     ]
   },
   "ada_4h": {
@@ -8980,7 +8960,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 3.03% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797366316713
+      "ts": 1797366630347
     },
     "outlook": {
       "key": "g2_dn",
@@ -10274,9 +10254,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0002,
-      "n_mentions": 23,
-      "attention_z": 1.995,
+      "polarity": 0.3047,
+      "n_mentions": 3,
+      "attention_z": -1.854,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -10335,7 +10315,6 @@
       "cooldownUntil": 1796270400000
     },
     "attention": [
-      9,
       8,
       8,
       8,
@@ -10430,7 +10409,8 @@
       21,
       21,
       22,
-      23
+      23,
+      3
     ]
   },
   "xrp_4h": {
@@ -10447,7 +10427,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 1.92% below slow MA — needs to cross above first, then clear 0.1%.",
-      "ts": 1797366316713
+      "ts": 1797366630347
     },
     "outlook": {
       "key": "g2_dn",
@@ -11741,9 +11721,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": 0.0191,
-      "n_mentions": 44,
-      "attention_z": 0.813,
+      "polarity": 0,
+      "n_mentions": 1,
+      "attention_z": -5,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -11845,7 +11825,6 @@
     },
     "attention": [
       30,
-      30,
       27,
       34,
       29,
@@ -11939,7 +11918,8 @@
       41,
       44,
       40,
-      44
+      44,
+      1
     ]
   },
   "ltc_4h": {
@@ -11956,7 +11936,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA is 0.67% above slow (past the 0% bar), but there's no fresh cross right now — this only fires on the bar it first crosses. Price is below the 200-bar trend filter (would block a buy even on a good cross).",
-      "ts": 1797366316713
+      "ts": 1797366630347
     },
     "outlook": {
       "key": "g5_dn",
@@ -13251,8 +13231,8 @@
     ],
     "sentiment": {
       "polarity": 0,
-      "n_mentions": 3,
-      "attention_z": 1.418,
+      "n_mentions": 0,
+      "attention_z": -3.006,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -13355,7 +13335,6 @@
       2,
       2,
       2,
-      2,
       3,
       3,
       3,
@@ -13420,7 +13399,8 @@
       2,
       3,
       2,
-      3
+      3,
+      0
     ]
   },
   "avax_4h": {
@@ -13437,7 +13417,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.65% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1797366316713
+      "ts": 1797366630347
     },
     "outlook": {
       "key": "g4_dn",
@@ -13454,10 +13434,7 @@
       "days_studied": 500,
       "text": "This chart has looked like this 375 times before. 12 candles later, price was higher 53.07% of the time (this coin is higher 47.72% of the time in general), median move +0.34%."
     },
-    "brake": {
-      "reason": "lawsuit: Lawsuit claims nine deaths in California’s deadliest avalanche were preventable - The Guar",
-      "mentions": 30
-    },
+    "brake": null,
     "lastSignal": {
       "ts": 1795478428326,
       "action": "buy",
@@ -14734,17 +14711,11 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0779,
-      "n_mentions": 30,
-      "attention_z": -0.098,
-      "risk_flag": true,
-      "risk_reasons": [
-        "lawsuit: Lawsuit claims nine deaths in California’s deadliest avalanche were preventable - The Guar",
-        "lawsuit: Family of backcountry skier killed in Castle Peak avalanche files lawsuit against guides -",
-        "lawsuit: The Weather Desk: U.S. extreme weather, California avalanche lawsuit, NC12 latest - 13news",
-        "lawsuit: Tahoe avalanche that killed 9 could have been avoided by staying in mountain huts, lawsuit",
-        "lawsuit: Family of backcountry skier killed in California avalanche files lawsuit against guides - "
-      ]
+      "polarity": 0,
+      "n_mentions": 0,
+      "attention_z": -5,
+      "risk_flag": false,
+      "risk_reasons": []
     },
     "broker": {
       "cash": 9747.543331411413,
@@ -14801,7 +14772,6 @@
       "cooldownUntil": 1795550400000
     },
     "attention": [
-      39,
       37,
       36,
       37,
@@ -14896,7 +14866,8 @@
       27,
       29,
       28,
-      30
+      30,
+      0
     ]
   },
   "shib_1h": {
@@ -14913,7 +14884,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA is 0.81% above slow (past the 0.2% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
-      "ts": 1797366316713
+      "ts": 1797366630347
     },
     "outlook": {
       "key": "g7_dn",
@@ -16208,8 +16179,8 @@
     ],
     "sentiment": {
       "polarity": 0,
-      "n_mentions": 2,
-      "attention_z": 2.404,
+      "n_mentions": 1,
+      "attention_z": 0.538,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -16224,7 +16195,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      0,
       0,
       0,
       1,
@@ -16319,7 +16289,8 @@
       1,
       2,
       1,
-      2
+      2,
+      1
     ]
   },
   "pepe_4h": {
@@ -16336,7 +16307,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 1.28% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797366316713
+      "ts": 1797366630347
     },
     "outlook": {
       "key": "g3_dn",
@@ -17759,7 +17730,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.37% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797366316713
+      "ts": 1797366630347
     },
     "outlook": {
       "key": "g3_dn",
@@ -19182,7 +19153,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.47% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797366316713
+      "ts": 1797366630347
     },
     "outlook": {
       "key": "g0_dn",
@@ -20605,7 +20576,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.00% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1797366316713
+      "ts": 1797366630347
     },
     "outlook": {
       "key": "g4_dn",
@@ -21900,8 +21871,8 @@
     ],
     "sentiment": {
       "polarity": 0,
-      "n_mentions": 9,
-      "attention_z": 0.909,
+      "n_mentions": 0,
+      "attention_z": -2.057,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -21916,7 +21887,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      2,
       2,
       2,
       2,
@@ -22011,7 +21981,8 @@
       11,
       9,
       9,
-      9
+      9,
+      0
     ]
   },
   "toshi_1h": {
@@ -22028,7 +21999,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.00% above slow MA — needs a cross with the gap over 0.2% (0.20pts short).",
-      "ts": 1797366316713
+      "ts": 1797366630347
     },
     "outlook": {
       "key": "g5_dn",
