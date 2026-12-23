@@ -21,13 +21,13 @@
       "rss:https://ambcrypto.com/feed/": "ok",
       "rss:https://coinjournal.net/feed/": "ok",
       "rss:https://zycrypto.com/feed/": "ok",
-      "rss:https://news.google.com/rss/search?q=%22doge%22%20OR%20%22dogecoin%22%20OR%20%22doge%22%20OR%20%22btc%22%20OR%20%22bitcoin%22&hl=en-US&gl=US&ceid=US:en": "rss 503",
-      "rss:https://news.google.com/rss/search?q=%22btc%22%20OR%20%22eth%22%20OR%20%22ethereum%22%20OR%20%22eth%22%20OR%20%22sol%22&hl=en-US&gl=US&ceid=US:en": "rss 503",
-      "rss:https://news.google.com/rss/search?q=%22solana%22%20OR%20%22sol%22%20OR%20%22ada%22%20OR%20%22cardano%22%20OR%20%22ada%22&hl=en-US&gl=US&ceid=US:en": "rss 503",
-      "rss:https://news.google.com/rss/search?q=%22xrp%22%20OR%20%22ripple%22%20OR%20%22xrp%22%20OR%20%22ltc%22%20OR%20%22litecoin%22&hl=en-US&gl=US&ceid=US:en": "rss 503",
-      "rss:https://news.google.com/rss/search?q=%22ltc%22%20OR%20%22avax%22%20OR%20%22avalanche%22%20OR%20%22avax%22%20OR%20%22shib%22&hl=en-US&gl=US&ceid=US:en": "rss 503",
-      "rss:https://news.google.com/rss/search?q=%22pepe%22%20OR%20%22bonk%22%20OR%20%22mew%22%20OR%20%22brett%22%20OR%20%22toshi%22&hl=en-US&gl=US&ceid=US:en": "rss 503",
-      "rss:https://news.google.com/rss/search?q=crypto%20hack%20OR%20exploit%20OR%20rugpull%20OR%20delisting%20OR%20%22trading%20halted%22&hl=en-US&gl=US&ceid=US:en": "rss 503",
+      "rss:https://news.google.com/rss/search?q=%22doge%22%20OR%20%22dogecoin%22%20OR%20%22doge%22%20OR%20%22btc%22%20OR%20%22bitcoin%22&hl=en-US&gl=US&ceid=US:en": "ok",
+      "rss:https://news.google.com/rss/search?q=%22btc%22%20OR%20%22eth%22%20OR%20%22ethereum%22%20OR%20%22eth%22%20OR%20%22sol%22&hl=en-US&gl=US&ceid=US:en": "ok",
+      "rss:https://news.google.com/rss/search?q=%22solana%22%20OR%20%22sol%22%20OR%20%22ada%22%20OR%20%22cardano%22%20OR%20%22ada%22&hl=en-US&gl=US&ceid=US:en": "ok",
+      "rss:https://news.google.com/rss/search?q=%22xrp%22%20OR%20%22ripple%22%20OR%20%22xrp%22%20OR%20%22ltc%22%20OR%20%22litecoin%22&hl=en-US&gl=US&ceid=US:en": "ok",
+      "rss:https://news.google.com/rss/search?q=%22ltc%22%20OR%20%22avax%22%20OR%20%22avalanche%22%20OR%20%22avax%22%20OR%20%22shib%22&hl=en-US&gl=US&ceid=US:en": "ok",
+      "rss:https://news.google.com/rss/search?q=%22pepe%22%20OR%20%22bonk%22%20OR%20%22mew%22%20OR%20%22brett%22%20OR%20%22toshi%22&hl=en-US&gl=US&ceid=US:en": "ok",
+      "rss:https://news.google.com/rss/search?q=crypto%20hack%20OR%20exploit%20OR%20rugpull%20OR%20delisting%20OR%20%22trading%20halted%22&hl=en-US&gl=US&ceid=US:en": "ok",
       "data:doge_1h": "ok:binance.us",
       "data:doge_1d": "ok:binance.us",
       "data:btc_1h": "ok:binance.us",
@@ -133,7 +133,7 @@
         "ts": 1797552054339
       }
     },
-    "lastCycleTs": 1798062042544,
+    "lastCycleTs": 1798062325572,
     "sentiment_gates_trades": false
   },
   "doge_1h": {
@@ -150,7 +150,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.71% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1798062042544
+      "ts": 1798062325572
     },
     "outlook": {
       "key": "g3_up",
@@ -167,7 +167,10 @@
       "days_studied": 334,
       "text": "This chart has looked like this 345 times before. 12 candles later, price was higher 36.81% of the time (this coin is higher 46.62% of the time in general), median move -0.73%."
     },
-    "brake": null,
+    "brake": {
+      "reason": "hack: Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net. &lt;a hr",
+      "mentions": 2
+    },
     "lastSignal": {
       "ts": 1797613227733,
       "action": "buy",
@@ -1444,11 +1447,13 @@
       ]
     ],
     "sentiment": {
-      "polarity": 0,
-      "n_mentions": 0,
-      "attention_z": -3.582,
-      "risk_flag": false,
-      "risk_reasons": []
+      "polarity": -0.4973,
+      "n_mentions": 2,
+      "attention_z": -1.357,
+      "risk_flag": true,
+      "risk_reasons": [
+        "hack: Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net. &lt;a hr"
+      ]
     },
     "broker": {
       "cash": 10000,
@@ -1465,7 +1470,6 @@
       4,
       4,
       4,
-      4,
       3,
       3,
       1,
@@ -1556,7 +1560,8 @@
       2,
       2,
       1,
-      0
+      0,
+      2
     ]
   },
   "doge_1d": {
@@ -1573,7 +1578,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 4.80% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1798062042544
+      "ts": 1798062325572
     },
     "outlook": {
       "key": "g3_dn",
@@ -1592,7 +1597,7 @@
     },
     "brake": {
       "reason": "hack: Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack. Dogecoin users have recei",
-      "mentions": 3
+      "mentions": 11
     },
     "lastSignal": {
       "ts": 1789689632090,
@@ -2870,12 +2875,14 @@
       ]
     ],
     "sentiment": {
-      "polarity": 0.0159,
-      "n_mentions": 3,
-      "attention_z": -5,
+      "polarity": -0.1523,
+      "n_mentions": 11,
+      "attention_z": 0.378,
       "risk_flag": true,
       "risk_reasons": [
-        "hack: Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack. Dogecoin users have recei"
+        "hack: Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack. Dogecoin users have recei",
+        "hack: Dogecoin warns users after $4.9 million third-party bridge hack - Crypto News. &lt;a href=",
+        "hack: Dogecoin Issues Security Warning Following DOGE.GAY Bridge Hack - Cryptonews.net. &lt;a hr"
       ]
     },
     "broker": {
@@ -2911,7 +2918,6 @@
       11,
       11,
       11,
-      11,
       3,
       11,
       10,
@@ -3000,7 +3006,8 @@
       10,
       9,
       10,
-      3
+      3,
+      11
     ]
   },
   "btc_1h": {
@@ -3017,7 +3024,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.64% below slow MA — needs to cross above first, then clear 0.05%.",
-      "ts": 1798062042544
+      "ts": 1798062325572
     },
     "outlook": {
       "key": "g3_up",
@@ -3034,7 +3041,10 @@
       "days_studied": 334,
       "text": "This chart has looked like this 423 times before. 12 candles later, price was higher 43.03% of the time (this coin is higher 49.71% of the time in general), median move -0.18%."
     },
-    "brake": null,
+    "brake": {
+      "reason": "fraud: Lake Jackson City Council weighs Bitcoin kiosk ban over fraud concerns - The Facts. &lt;a ",
+      "mentions": 56
+    },
     "lastSignal": {
       "ts": 1797627637968,
       "action": "buy",
@@ -4311,11 +4321,14 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0153,
-      "n_mentions": 8,
-      "attention_z": -5,
-      "risk_flag": false,
-      "risk_reasons": []
+      "polarity": -0.0399,
+      "n_mentions": 56,
+      "attention_z": -0.513,
+      "risk_flag": true,
+      "risk_reasons": [
+        "fraud: Lake Jackson City Council weighs Bitcoin kiosk ban over fraud concerns - The Facts. &lt;a ",
+        "exploit: Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges - Bitcoin News. &lt;a hre"
+      ]
     },
     "broker": {
       "cash": 10000,
@@ -4328,7 +4341,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      66,
       66,
       63,
       63,
@@ -4423,7 +4435,8 @@
       54,
       54,
       56,
-      8
+      8,
+      56
     ]
   },
   "btc_4h": {
@@ -4440,7 +4453,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA is 1.14% above slow (past the 0% bar), but there's no fresh cross right now — this only fires on the bar it first crosses. Price is below the 200-bar trend filter (would block a buy even on a good cross).",
-      "ts": 1798062042544
+      "ts": 1798062325572
     },
     "outlook": {
       "key": "g6_dn",
@@ -4457,7 +4470,10 @@
       "days_studied": 500,
       "text": "This chart has looked like this 86 times before. 12 candles later, price was higher 59.3% of the time (this coin is higher 49.34% of the time in general), median move +1.33%."
     },
-    "brake": null,
+    "brake": {
+      "reason": "fraud: Lake Jackson City Council weighs Bitcoin kiosk ban over fraud concerns - The Facts. &lt;a ",
+      "mentions": 99
+    },
     "lastSignal": {
       "ts": 1797998433582,
       "action": "skip",
@@ -5734,11 +5750,14 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0017,
-      "n_mentions": 15,
-      "attention_z": -5,
-      "risk_flag": false,
-      "risk_reasons": []
+      "polarity": 0.0026,
+      "n_mentions": 99,
+      "attention_z": 0.455,
+      "risk_flag": true,
+      "risk_reasons": [
+        "fraud: Lake Jackson City Council weighs Bitcoin kiosk ban over fraud concerns - The Facts. &lt;a ",
+        "exploit: Evernode Exploit Drains Over 2,000 Accounts as EVR Token Plunges - Bitcoin News. &lt;a hre"
+      ]
     },
     "broker": {
       "cash": 10000,
@@ -5751,7 +5770,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      93,
       93,
       93,
       94,
@@ -5846,7 +5864,8 @@
       96,
       97,
       99,
-      15
+      15,
+      99
     ]
   },
   "eth_4h": {
@@ -5863,7 +5882,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA is 0.66% above slow (past the 0.2% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
-      "ts": 1798062042544
+      "ts": 1798062325572
     },
     "outlook": {
       "key": "g5_dn",
@@ -7157,9 +7176,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": -0.0277,
-      "n_mentions": 9,
-      "attention_z": -4.527,
+      "polarity": 0.0875,
+      "n_mentions": 56,
+      "attention_z": 0.117,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -7218,7 +7237,6 @@
       "cooldownUntil": 1797566400000
     },
     "attention": [
-      53,
       57,
       57,
       56,
@@ -7313,7 +7331,8 @@
       57,
       57,
       57,
-      9
+      9,
+      56
     ]
   },
   "sol_1h": {
@@ -7330,7 +7349,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.09% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1798062042544
+      "ts": 1798062325572
     },
     "outlook": {
       "key": "g4_up",
@@ -8624,9 +8643,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": 0,
-      "n_mentions": 1,
-      "attention_z": -3.094,
+      "polarity": 0.0289,
+      "n_mentions": 14,
+      "attention_z": -0.543,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -8910,7 +8929,6 @@
     },
     "attention": [
       22,
-      22,
       23,
       24,
       24,
@@ -9004,7 +9022,8 @@
       9,
       10,
       12,
-      1
+      1,
+      14
     ]
   },
   "ada_4h": {
@@ -9021,7 +9040,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 1.10% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1798062042544
+      "ts": 1798062325572
     },
     "outlook": {
       "key": "g4_dn",
@@ -9038,7 +9057,10 @@
       "days_studied": 500,
       "text": "This chart has looked like this 193 times before. 12 candles later, price was higher 56.48% of the time (this coin is higher 43.67% of the time in general), median move +0.79%."
     },
-    "brake": null,
+    "brake": {
+      "reason": "lawsuit: Former West Ada teacher s 'Everyone is welcome here' poster lawsuit dismissed - KBOI. &lt;",
+      "mentions": 25
+    },
     "lastSignal": {
       "ts": 1797638446567,
       "action": "update_stop",
@@ -10315,11 +10337,15 @@
       ]
     ],
     "sentiment": {
-      "polarity": 0.3714,
-      "n_mentions": 1,
-      "attention_z": -2.675,
-      "risk_flag": false,
-      "risk_reasons": []
+      "polarity": -0.0705,
+      "n_mentions": 25,
+      "attention_z": 1.397,
+      "risk_flag": true,
+      "risk_reasons": [
+        "lawsuit: Former West Ada teacher s 'Everyone is welcome here' poster lawsuit dismissed - KBOI. &lt;",
+        "lawsuit: Former West Ada teacher's 'Everyone Is Welcome' poster lawsuit dismissed by federal judge ",
+        "lawsuit: Former West Ada teacher’s 'Everyone is welcome here' poster lawsuit dismissed - KBOI. &lt;"
+      ]
     },
     "broker": {
       "cash": 9899.021298144724,
@@ -10390,7 +10416,6 @@
       "cooldownUntil": 1796270400000
     },
     "attention": [
-      10,
       9,
       11,
       10,
@@ -10485,7 +10510,8 @@
       26,
       24,
       26,
-      1
+      1,
+      25
     ]
   },
   "xrp_4h": {
@@ -10502,7 +10528,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 1.03% below slow MA — needs to cross above first, then clear 0.1%.",
-      "ts": 1798062042544
+      "ts": 1798062325572
     },
     "outlook": {
       "key": "g4_dn",
@@ -11796,9 +11822,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": 0.079,
-      "n_mentions": 9,
-      "attention_z": -3.678,
+      "polarity": 0.035,
+      "n_mentions": 60,
+      "attention_z": 1.615,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -11913,7 +11939,6 @@
       "cooldownUntil": 1797897634023
     },
     "attention": [
-      36,
       37,
       39,
       39,
@@ -12008,7 +12033,8 @@
       59,
       58,
       59,
-      9
+      9,
+      60
     ]
   },
   "ltc_4h": {
@@ -12025,7 +12051,7 @@
     "explain": {
       "state": "in_position",
       "text": "holding since $42.7314 — now -0.05%. watching for the 5/20 MA to cross back down (gap 0.06% now). Stop $41.2743, target $45.5814, trailing 2×ATR.",
-      "ts": 1798062042544
+      "ts": 1798062325572
     },
     "outlook": {
       "key": "g5_up",
@@ -13319,9 +13345,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": 0,
-      "n_mentions": 0,
-      "attention_z": -3.619,
+      "polarity": 0.1984,
+      "n_mentions": 2,
+      "attention_z": -1.187,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -13405,7 +13431,6 @@
       "cooldownUntil": 1791835200000
     },
     "attention": [
-      2,
       2,
       2,
       2,
@@ -13500,7 +13525,8 @@
       4,
       3,
       2,
-      0
+      0,
+      2
     ]
   },
   "avax_4h": {
@@ -13517,7 +13543,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 2.13% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1798062042544
+      "ts": 1798062325572
     },
     "outlook": {
       "key": "g2_dn",
@@ -14811,9 +14837,9 @@
       ]
     ],
     "sentiment": {
-      "polarity": 0,
-      "n_mentions": 0,
-      "attention_z": -2.75,
+      "polarity": 0.0099,
+      "n_mentions": 22,
+      "attention_z": 1.146,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -14872,7 +14898,6 @@
       "cooldownUntil": 1795550400000
     },
     "attention": [
-      7,
       7,
       6,
       7,
@@ -14967,7 +14992,8 @@
       22,
       22,
       22,
-      0
+      0,
+      22
     ]
   },
   "shib_1h": {
@@ -14984,7 +15010,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.44% below slow MA — needs to cross above first, then clear 0.2%.",
-      "ts": 1798062042544
+      "ts": 1798062325572
     },
     "outlook": {
       "key": "g2_dn",
@@ -16279,8 +16305,8 @@
     ],
     "sentiment": {
       "polarity": 0,
-      "n_mentions": 0,
-      "attention_z": -2.878,
+      "n_mentions": 1,
+      "attention_z": -1.662,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -16298,7 +16324,6 @@
       3,
       3,
       3,
-      3,
       4,
       4,
       4,
@@ -16390,7 +16415,8 @@
       1,
       1,
       1,
-      0
+      0,
+      1
     ]
   },
   "pepe_4h": {
@@ -16407,7 +16433,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA is 0.84% above slow (past the 0% bar), but there's no fresh cross right now — this only fires on the bar it first crosses.",
-      "ts": 1798062042544
+      "ts": 1798062325572
     },
     "outlook": {
       "key": "g5_up",
@@ -17702,8 +17728,8 @@
     ],
     "sentiment": {
       "polarity": 0,
-      "n_mentions": 0,
-      "attention_z": -2.37,
+      "n_mentions": 1,
+      "attention_z": -1.712,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -17724,7 +17750,6 @@
       1,
       1,
       1,
-      1,
       0,
       2,
       2,
@@ -17813,7 +17838,8 @@
       1,
       1,
       1,
-      0
+      0,
+      1
     ]
   },
   "bonk_4h": {
@@ -17830,7 +17856,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 2.15% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1798062042544
+      "ts": 1798062325572
     },
     "outlook": {
       "key": "g2_dn",
@@ -19253,7 +19279,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.00% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1798062042544
+      "ts": 1798062325572
     },
     "outlook": {
       "key": "g4_dn",
@@ -20668,7 +20694,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.00% below slow MA — needs to cross above first, then clear 0%.",
-      "ts": 1798062042544
+      "ts": 1798062325572
     },
     "outlook": {
       "key": "g4_dn",
@@ -21963,8 +21989,8 @@
     ],
     "sentiment": {
       "polarity": 0,
-      "n_mentions": 0,
-      "attention_z": -1.501,
+      "n_mentions": 1,
+      "attention_z": -0.815,
       "risk_flag": false,
       "risk_reasons": []
     },
@@ -21979,7 +22005,6 @@
       "cooldownUntil": 0
     },
     "attention": [
-      4,
       3,
       3,
       3,
@@ -22074,7 +22099,8 @@
       1,
       1,
       1,
-      0
+      0,
+      1
     ]
   },
   "toshi_1h": {
@@ -22091,7 +22117,7 @@
     "explain": {
       "state": "watching",
       "text": "fast MA 0.00% above slow MA — needs a cross with the gap over 0.2% (0.20pts short).",
-      "ts": 1798062042544
+      "ts": 1798062325572
     },
     "outlook": {
       "key": "g5_dn",
